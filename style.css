@@ -1,0 +1,166 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #17243a;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+section {
+    padding: 70px 8%;
+    min-height: 220px;
+}
+
+#home {
+    min-height: 400px;
+    padding-top: 110px;
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    color: #8da5ff;
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+p {
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    background: #718cff;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #17243a;
+}
+/* Professional Home Section */
+
+.hero {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(120deg, #101827, #243b70);
+    padding: 80px 8%;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.welcome {
+    color: #8da5ff;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #8da5ff;
+}
+
+.hero h2 {
+    color: #d5def5;
+}
+
+.hero p {
+    line-height: 1.8;
+}
+
+.secondary {
+    background: transparent;
+    border: 1px solid white;
+    margin-left: 8px;
+}
+
+/* About Me Section */
+
+.about {
+    padding: 80px 10%;
+    background-color: #f5f7fa;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.profile-image img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #2563eb;
+}
+
+.about-content {
+    max-width: 600px;
+}
+
+.about-content h2 {
+    font-size: 35px;
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.about-content h3 {
+    font-size: 25px;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #555;
+}
+
+.about-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.about-btn:hover {
+    background-color: #1d4ed8;
+}
