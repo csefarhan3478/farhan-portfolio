@@ -1,4 +1,1 @@
-
-console.log("Welcome to Farhan Dipu Portfolio!");
-
-alert("Welcome to my personal website!");
+// Portfolio navigation uses standard in-page links. No popup is shown on page load.
