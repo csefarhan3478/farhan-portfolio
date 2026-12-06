@@ -20,3 +20,4 @@ footer{text-align:center;padding:24px;background:#070d18;color:#9eabc0;font-size
 a:focus-visible{outline:3px solid #91aaff;outline-offset:3px}
 @media(max-width:760px){.site-header{padding:14px 5%;flex-direction:column;gap:10px}.brand{font-size:22px}nav{gap:8px 14px}nav a{font-size:13px}.hero{padding:54px 7%;flex-direction:column-reverse;text-align:center;gap:28px}.hero-photo-wrap{flex-basis:260px;width:220px;height:260px}.hero-actions{justify-content:center}.section{padding:58px 7%}.about-section{flex-direction:column;text-align:center;gap:26px}.section-photo{width:180px;height:230px;flex-basis:230px}.section h2{font-size:30px}}
 @media(max-width:380px){nav{gap:7px 10px}nav a{font-size:12px}.hero h1{font-size:32px}.hero-photo-wrap{width:200px;height:245px;flex-basis:245px}}
+.contact-links{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin:22px 0 14px}.email-text{font-size:14px}.email-text a{color:#91aaff;text-decoration:none;overflow-wrap:anywhere}
